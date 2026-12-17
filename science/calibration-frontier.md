@@ -124,7 +124,7 @@ Prepare the same maximizing weight $`w`$ for all $`N`$ contacts. Do not conditio
 M_{\rm tot}=NM(w)+\begin{pmatrix}0&0\\0&J\end{pmatrix}.
 ```
 
-For positive finite $`J`$, the nuisance diagonal entry is positive. Define the scalar efficient direction and information at this point by
+For positive finite *J*, the nuisance diagonal entry is positive. Define the scalar efficient direction and information at this point by
 
 ```math
 q=-\frac{(M_{\rm tot})_{\theta d}}{(M_{\rm tot})_{dd}},\qquad
@@ -138,7 +138,7 @@ This is a Schur complement for one scalar target, not a claim that all entries o
 I=N\left[F_w+\frac{C_w r_\theta^2 j}{j+C_w r_d^2}\right].
 ```
 
-Here is an explicit estimator with variance exactly $`1/I`$ if $`I\gt 0`$. Let $`S_d(Y)=\partial_d\log P_d(Y)|_0`$ denote the calibration score, which is a known function of the record and nominal nuisance point. It has expectation zero at the point and variance $`J`$. On each independently produced output pair, measure the Hermitian scalar observable $`L_\theta+q L_d`$ in its eigenbasis, and let $`X_i`$ be its real eigenvalue outcome. Define
+Here is an explicit estimator with variance exactly $`1/I`$ if $`I\gt 0`$. Let $`S_d(Y)=\partial_d\log P_d(Y)|_0`$ denote the calibration score, which is a known function of the record and nominal nuisance point. It has expectation zero at the point and variance *J*. On each independently produced output pair, measure the Hermitian scalar observable $`L_\theta+q L_d`$ in its eigenbasis, and let $`X_i`$ be its real eigenvalue outcome. Define
 
 ```math
 \widehat\theta=\theta_0+\frac{\sum_{i=1}^N X_i+qS_d(Y)}{I}.

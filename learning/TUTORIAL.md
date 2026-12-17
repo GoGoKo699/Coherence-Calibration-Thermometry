@@ -43,7 +43,7 @@ If dephasing is supplied exactly, this contributes $`C_wr_\theta^2`$ temperature
 
 ## 3. Pay for a separate calibration record
 
-Suppose independent classical calibration data carries Fisher information $`J`$ about dephasing only. There are $`N`$ fixed-duration thermal contacts, so write $`j=J/N`$. Its contribution per thermal contact to the nuisance Fisher entry is $`j`$. The state's Schur complement is
+Suppose independent classical calibration data carries Fisher information *J* about dephasing only. There are $`N`$ fixed-duration thermal contacts, so write $`j=J/N`$. Its contribution per thermal contact to the nuisance Fisher entry is $`j`$. The state's Schur complement is
 
 ```math
 f_w(j)=wF_0+(1-w)F_1+

@@ -21,7 +21,7 @@ The section and equation numbers below refer to arXiv v3 unless the correction i
 
 The review uses a parameter vector and partitions it into coordinates of interest and nuisance coordinates. Our parameter of interest is the dimensionless inverse temperature $`\theta`$ and the nuisance coordinate is the independent dimensionless pure-dephasing strength $`d`$.
 
-- The review's SLD information matrix becomes the two-by-two matrix of derivatives in $`\theta,d`$. For clarity, use $`M`$ for that matrix in the project, reserving $`J`$ for the independently supplied calibration Fisher information.
+- The review's SLD information matrix becomes the two-by-two matrix of derivatives in $`\theta,d`$. For clarity, use $`M`$ for that matrix in the project, reserving *J* for the independently supplied calibration Fisher information.
 - The review's partial SLD Fisher information becomes $`M_{\theta\theta}-M_{\theta d}^{2}/M_{dd}`$ when $`M_{dd}>0`$. The corresponding minimum locally unbiased variance is the reciprocal.
 - The review's projected score is $`L_\theta-(M_{\theta d}/M_{dd})L_d`$. On a calibration record, the classical score is another commuting observable. Adding it to the joint score increases only the nuisance information entry.
 - The probe in this project is chosen before a fixed contact. The review's state-level estimation formalism applies to any resulting output family, for a fixed strategy. It does not automatically optimize over adaptive channel calls.

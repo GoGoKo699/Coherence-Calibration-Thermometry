@@ -2,7 +2,7 @@
 
 **How much of the quantum-memory advantage of a finite-time thermometer survives when its coherence decay is not calibrated?** At a fixed contact duration, even arbitrarily weak independent unknown pure dephasing removes the entire local precision advantage of coherent feedback. We give an exact calibration-information frontier, including a converse for arbitrary adaptive quantum strategies and a simple attaining experiment.
 
-A qubit interacts with a thermal bath for the same duration on each of $`N`$ calls. The energy gap and population-relaxation law are supplied. Temperature coordinate $`\theta`$ and an extra positive dephasing parameter $`d`$ are independently unknown. The bath is inaccessible, but the receiver may use protected ancillas, interleaved controls, arbitrary measurement feedback and a final joint measurement. A separate, independent calibration record may supply Fisher information $`J`$ about dephasing alone.
+A qubit interacts with a thermal bath for the same duration on each of $`N`$ calls. The energy gap and population-relaxation law are supplied. Temperature coordinate $`\theta`$ and an extra positive dephasing parameter $`d`$ are independently unknown. The bath is inaccessible, but the receiver may use protected ancillas, interleaved controls, arbitrary measurement feedback and a final joint measurement. A separate, independent calibration record may supply Fisher information *J* about dephasing alone.
 
 Let $`a(\theta)`$ and $`b(\theta)`$ be the excitation and relaxation probabilities, and let $`c(\theta,d)`$ be the coherence transfer. Define
 
@@ -34,7 +34,7 @@ The zero-calibration term is interpreted as zero, including at the endpoint weig
 
 The converse is not limited to independent probes. Along a least-favorable nuisance direction, a physical change of dephasing can keep normalized coherence $`r`$ constant. An exact Kraus representation then bounds the directional information gained at every channel call, even with adaptive coherent control. Optimizing the direction and Kraus gauge gives the full frontier.
 
-The attaining probe is $`\sqrt{w}|00\rangle+\sqrt{1-w}|11\rangle`$ (one sensing qubit and one protected ancillary qubit), with local efficient scalar SLD readout and the separately supplied calibration score. With no calibration, the better of the two energy inputs and ordinary energy readout is optimal; no ancilla is necessary. If $`J=o(N)`$, the per-contact calibration-induced improvement vanishes.
+The attaining probe is $`\sqrt{w}|00\rangle+\sqrt{1-w}|11\rangle`$ (one sensing qubit and one protected ancillary qubit), with local efficient scalar SLD readout and the separately supplied calibration score. With no calibration, the better of the two energy inputs and ordinary energy readout is optimal; no ancilla is necessary. If *J* = o(*N*), the per-contact calibration-induced improvement vanishes.
 
 ## A matched thermometry example
 
@@ -43,8 +43,8 @@ A [December 2026 study](https://arxiv.org/abs/2612.04655) shows a nearly twofold
 | Knowledge of the same channel's dephasing | Optimum information per contact |
 |---|---:|
 | None | 1.06654 |
-| Independent calibration $`J/N=0.01`$ | 14.28098 |
-| Independent calibration $`J/N=0.1`$ | 26.21009 |
+| Independent calibration *J/N* = 0.01 | 14.28098 |
+| Independent calibration *J/N* = 0.1 | 26.21009 |
 | Exact prior calibration | 28.95268 |
 
 A calibrated Bell-input measurement already gives 28.82948, greater than 1.96 times the previously established no-dephasing classical-feedback upper bound at this operating point. The collapse in the uncalibrated row is a loss of usable parameter information, not simply physical decoherence. The earlier work's calibrated advantage remains valid in its stated model.

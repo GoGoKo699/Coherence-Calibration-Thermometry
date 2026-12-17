@@ -23,7 +23,7 @@ f(j)=\max_{0\le w\le1}\left[F_w+
 
 Several consequences follow immediately.
 
-- At $`J=0`$, the effective information per contact equals $`F_{\max}`$.
+- At *J* = 0, the effective information per contact equals $`F_{\max}`$.
 - Increasing $`j`$ cannot decrease the optimum. For each fixed weight the positive coherence contribution increases toward its calibrated value.
 - In the limit $`j\to\infty`$, the optimum approaches the exact calibrated optimum. This follows, for example, from the uniform convergence of the objective on the compact weight interval.
 - Any finite calibration satisfies the bound
@@ -32,7 +32,7 @@ Several consequences follow immediately.
 F_{\max}\le f(j)\le F_{\max}+j\left(\frac{r_\theta}{r_d}\right)^2.
 ```
 
-The second inequality is obtained by bounding the coherence term by $`j r_\theta^2/r_d^2`$, or by directly choosing the zero-normalized-coherence tangent. Thus $`J=o(N)`$ cannot sustain a strictly positive improvement **per contact** at a fixed nominal point. To sustain an excess of at least $`\varepsilon\gt 0`$ where $`r_\theta\ne0`$, calibration must satisfy
+The second inequality is obtained by bounding the coherence term by $`j r_\theta^2/r_d^2`$, or by directly choosing the zero-normalized-coherence tangent. Thus *J* = o(*N*) cannot sustain a strictly positive improvement **per contact** at a fixed nominal point. To sustain an excess of at least $`\varepsilon\gt 0`$ where $`r_\theta\ne0`$, calibration must satisfy
 
 ```math
 J\ge N\varepsilon\left(\frac{r_d}{r_\theta}\right)^2.

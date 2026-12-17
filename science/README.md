@@ -4,7 +4,7 @@ Can a quantum thermometer's coherent-control advantage survive an unknown cohere
 
 For a fixed-duration thermal qubit channel with known population-relaxation model and independently unknown dephasing, the answer is exact: **uncalibrated dephasing eliminates every coherent-control improvement in local scalar thermometry**. The optimal experiment is simply to choose an energy eigenstate as input and measure the output energy. This statement covers arbitrary finite quantum memory, entangled probes, collective readout and adaptive processing between contacts.
 
-An independent calibration record containing classical information about the dephasing parameter restores the quantum contribution according to a sharp information law. For $`N`$ thermal contacts and calibration Fisher information $`J`$, let $`j=J/N`$. The theorem is
+An independent calibration record containing classical information about the dephasing parameter restores the quantum contribution according to a sharp information law. For $`N`$ thermal contacts and calibration Fisher information *J*, let $`j=J/N`$. The theorem is
 
 ```math
 I^*(N,J)=N\max_{0\le w\le 1}
