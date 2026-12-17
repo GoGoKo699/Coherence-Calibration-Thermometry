@@ -95,7 +95,7 @@ D=(1-p)\sqrt{a(1-a)}+p\sqrt{b(1-b)}.
 With the same fixed-contact resource contract and independently adjustable coherence preserving $`\lvert r\rvert\lt 1`$, the exact optimal variance is
 
 ```math
-\operatorname{Var}_0(\widehat p)_{\min}=\frac{D^2}{Nq^2}.
+\mathrm{Var}_0(\widehat p)_{\min}=\frac{D^2}{Nq^2}.
 ```
 
 For the converse choose a local tangent in the two transition probabilities

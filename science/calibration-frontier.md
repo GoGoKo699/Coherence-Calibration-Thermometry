@@ -76,7 +76,7 @@ Let $`L_\mu`$ denote the symmetric logarithmic derivative (SLD) of $`\rho_w`$ in
 \partial_\mu\rho_w=\frac{L_\mu\rho_w+\rho_wL_\mu}{2}.
 ```
 
-Its quantum information matrix has components $`M_{\mu\nu}=\operatorname{Re}\operatorname{Tr}(\rho_w L_\mu L_\nu)`$. For a full-rank qubit with Bloch vector $`\mathbf s`$, the SLD metric in differential form is
+Its quantum information matrix has components $`M_{\mu\nu}=\mathrm{Re}\mathrm{Tr}(\rho_w L_\mu L_\nu)`$. For a full-rank qubit with Bloch vector $`\mathbf s`$, the SLD metric in differential form is
 
 ```math
 d\ell^2=d\mathbf s\cdot d\mathbf s+

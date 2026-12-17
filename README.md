@@ -14,13 +14,14 @@ A=1-a,\qquad B=1-b,\qquad r=\frac{c}{\sqrt{AB}},
 At every regular interior operating point with $`r_d\ne0`$, the optimum local nuisance-adjusted Fisher information per call is
 
 ```math
-\begin{aligned}
-f(j)&=\max_{0\le w\le1}
+f(j)=\max_{0\le w\le1}
 \left[wF_0+(1-w)F_1+
-\frac{C_w r_\theta^2 j}{j+C_w r_d^2}\right],\
-C_w&=\frac{4w(1-w)AB}{(wA+(1-w)B)(1-r^2)},
+\frac{C_w r_\theta^2 j}{j+C_w r_d^2}\right].
+```
+
+```math
+C_w=\frac{4w(1-w)AB}{(wA+(1-w)B)(1-r^2)},
 \qquad j=J/N.
-\end{aligned}
 ```
 
 The zero-calibration term is interpreted as zero, including at the endpoint weights. In particular,

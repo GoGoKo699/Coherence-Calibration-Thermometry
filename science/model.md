@@ -2,14 +2,18 @@
 
 ## 1. Thermalization with a separately unknown coherence decay
 
-Use the energy basis $`\{|0\rangle,|1\rangle\}`$ of a probe qubit, with ground state first and known positive gap $`E=\hbar\Delta`$. A thermal contact of fixed duration maps density-matrix entries as
+Use the energy basis $`\{|0\rangle,|1\rangle\}`$ of a probe qubit, with ground state first and known positive gap $`E=\hbar\Delta`$. A thermal contact of fixed duration maps the input density matrix $`\rho`$ to $`\sigma=\mathcal E_{\theta,d}(\rho)`$ as
 
 ```math
-\begin{aligned}
-[\mathcal E_{\theta,d}(\rho)]_{00}&=(1-a)\rho_{00}+b\rho_{11},\\
-[\mathcal E_{\theta,d}(\rho)]_{11}&=a\rho_{00}+(1-b)\rho_{11},\\
-[\mathcal E_{\theta,d}(\rho)]_{01}&=c\rho_{01},
-\end{aligned}
+\sigma_{00}=(1-a)\rho_{00}+b\rho_{11},
+```
+
+```math
+\sigma_{11}=a\rho_{00}+(1-b)\rho_{11},
+```
+
+```math
+\sigma_{01}=c\rho_{01},
 ```
 
 with Hermitian-conjugate lower off-diagonal entry. Here $`a=a(\theta)`$ is the excitation probability of a ground input, $`b=b(\theta)`$ the relaxation probability of an excited input, and $`c=c(\theta,d)`$ the real coherence-transfer factor in the rotating frame. The scalar parameter of interest $`\theta`$ is a temperature coordinate, and $`d`$ is an independent nuisance parameter. The population law is known as a function of $`\theta`$: it has no $`d`$ dependence.

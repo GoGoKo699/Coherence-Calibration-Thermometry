@@ -26,12 +26,19 @@ If calibration is absent, we can select $`z=-r_\theta/r_d`$. Temperature still c
 In the probe energy basis define
 
 ```math
-\begin{aligned}
-K_0&=\operatorname{diag}(\sqrt A\cos\alpha,\sqrt B\cos\beta),\\
-K_1&=\operatorname{diag}(\sqrt A\sin\alpha,\sqrt B\sin\beta),\\
-K_2&=\sqrt a\,|1\rangle\langle0|,\\
-K_3&=\sqrt b\,|0\rangle\langle1|.
-\end{aligned}
+K_0=\mathrm{diag}(\sqrt A\cos\alpha,\sqrt B\cos\beta),
+```
+
+```math
+K_1=\mathrm{diag}(\sqrt A\sin\alpha,\sqrt B\sin\beta),
+```
+
+```math
+K_2=\sqrt a\,|1\rangle\langle0|,
+```
+
+```math
+K_3=\sqrt b\,|0\rangle\langle1|.
 ```
 
 Choose the angles so that $`\beta-\alpha=\arccos r`$. The stay probabilities and jump probabilities then reproduce the populations in the channel definition. The off-diagonal entries of the two diagonal Kraus terms sum to $`\sqrt{AB}\cos(\beta-\alpha)=c`$, so the Kraus operators reproduce the entire channel. This real family is regular under the hypotheses of the model.
@@ -50,7 +57,7 @@ A direct derivative calculation gives two useful identities:
 
 ```math
 4\sum_{k=0}^3\dot K_k^\dagger\dot K_k
-=\operatorname{diag}\left(
+=\mathrm{diag}\left(
 F_0+4A x^2,\ 
 F_1+4B\left(x-\frac{\dot r}{\sqrt{1-r^2}}\right)^2
 \right).
