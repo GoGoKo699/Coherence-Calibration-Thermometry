@@ -1,0 +1,22 @@
+# Coherence Calibration Thermometry
+
+Question: can coherent-feedback thermometry retain a precision advantage if extra pure dephasing is independently unknown? At fixed-duration fresh qubit thermal contacts, local nuisance-adjusted information has an exact calibration-resource frontier, with no gain over energy-basis preparation and readout in the absence of calibration.
+
+## Reading routes
+- Start with README.md and science/README.md for the operational story.
+- science/model.md: channel, local-unbiased scalar estimation, supplied resources, and theorem.
+- science/adaptive-converse.md: least-favorable nuisance tangent, Kraus derivative geometry and purification bound for all adaptive combs.
+- science/calibration-frontier.md: minimax equality, energy-correlated ancilla output SLD metric, and local efficient-score attainment.
+- science/interpretation.md: numerical matched example, calibration budget, known/unknown dephasing distinction, and limitations.
+- references/RELATED_WORK.md and references/references.bib: prior thermal-channel and quantum estimation results; the newly established contribution is the calibration frontier, not general SLD or channel-extension machinery.
+- learning/ANCHOR.md: verified Suzuki–Yang–Hayashi educational anchor and corrected scalar nuisance framework.
+- learning/MILESTONES.md: exactly 30 project-specific understanding milestones.
+- learning/TUTORIAL.md: worked explanatory route.
+- verification/README.md and verification/verify.py: reproducible finite checks and their boundaries.
+
+## Key distinctions
+- Fixed-duration independent channel calls, not an unknown bath trajectory, adjustable interrogation duration, or global Gibbs-state replacement.
+- A local scalar temperature estimator is first-order unbiased in temperature and insensitive to the unknown dephasing. Known and independently unknown dephasing at the same physical channel are different experiments.
+- Count every call; independent calibration Fisher information J is a separate statistical resource, not furnished bath access or a free pilot.
+- The exact attainable quantity is nuisance-adjusted information, not a multiparameter simultaneous-estimation assertion, single-probe numerical QFI upper bound, or global finite-sample minimax guarantee.
+- Positive interior dephasing and local differentiability are essential to the nuisance tangent.
