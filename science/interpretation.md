@@ -1,6 +1,6 @@
 # Physical meaning of the calibration law
 
-The exact result concerns a fixed thermal contact called as a channel. Quantum control has access to the input probe, the output probe and protected memory, but not to the microscopic bath or any adjustable controls within a contact.
+The fixed-duration result concerns a thermal contact called as a channel. The [duration-menu extension](duration-menu.md) changes this resource while keeping the thermalizing semigroup and independently unknown physical rate common to the settings. Quantum control has access to the input probe, the output probe and protected memory, but not to the microscopic bath or any adjustable controls within a contact.
 
 ## 1. Why the advantage is conditional
 
@@ -122,10 +122,16 @@ Z=\frac{(1-p)U(X-a)}{qw}
 
 It has mean zero, derivative equal to the differential of $`p`$ with respect to the true transition probabilities, and no dependence on the coherence nuisance. Its variance is $`D^2/q^2`$ by the minimizing weight. The nominally centered estimator $`p_0+N^{-1}\sum_i Z_i`$ has exactly the stated local variance. The randomization uses every call and avoids any divisibility restriction on a finite number of contacts. This extension is still a regular local statement: it does not supply a finite-calibration frontier when multiple nuisances are unknown.
 
-## 5. Limits of the interpretation
+## 5. Duration as an internal calibration resource
+
+At a single duration, a nuisance direction keeping normalized coherence constant suffices for the no-gain theorem. With multiple durations and one shared unknown physical dephasing rate, the normalized-coherence tangent depends on duration. Pooling distinct settings can restore information without a separate calibration record. The [exact menu frontier](duration-menu.md) accounts for all calls and includes arbitrary adaptive choices and protected quantum memory; two settings suffice for attainment.
+
+The [matched comparison](coherent-feedback-gap.md) is stronger than merely beating energy preparation. Its classical upper bound includes arbitrary single-qubit controls and a retained coherent sensing probe with only classical side records. At two prescribed durations the same coherent-reference architecture attains more than twice that bound. This is an information-per-contact statement. The [time-only limit](contact-time.md) explains why free contact subdivision and resets would invalidate the per-call interpretation as a universal time advantage.
+
+## 6. Limits of the interpretation
 
 - The uncertainty is an independently stable, interior nuisance. A supplied functional relationship tying dephasing to temperature is different and may leave useful coherent sensitivity.
 - This is a regular local precision theorem, with inputs and estimators fixed at a nominal parameter point. It does not provide a globally unbiased finite-sample estimator or claim a uniform minimax rate over parameter intervals.
-- The channel is used at one fixed duration with fresh environments. Multiple durations, intermediate pulses within a contact, accessible environment measurements, memory in the bath and extra temperature-dependent probes are not covered.
-- The additional calibration record contains only nuisance information and is independent as specified in the model. A real calibration device would need a separate model and accounting of its physical cost. The formula does not count external calibration Fisher information as though it were the same unit as a thermal contact.
-- A nonzero local Fisher-information gain does not by itself guarantee a practical wall-clock, energy or hardware-cost advantage. The exact theorem identifies a statistical resource law and an attaining fixed-slot circuit/measurement architecture.
+- Fresh environments are used for every contact. The fixed-duration frontier, finite duration menu and ideal time-only limit specify distinct resources. The menu theorem assumes one shared physical dephasing rate, not independent unrelated nuisance parameters at each duration. Intermediate pulses inside a microscopic contact, accessible environment measurements, bath memory and extra temperature-dependent probes are not covered.
+- The additional calibration record contains only nuisance information and is independent as specified in the model. A real calibration device would need a separate model and accounting of its physical cost. The formula does not count external calibration Fisher information as though it were the same unit as a thermal contact. Duration diversity uses only the charged contacts and does not need this external record in the two-setting separation.
+- A nonzero local Fisher-information gain does not by itself guarantee a practical wall-clock, energy or hardware-cost advantage. The exact theorems identify statistical resource laws and attaining circuits. Hardware comparison would need timing overhead, preparation and readout cost, and validity of the Markov approximation on the chosen durations.

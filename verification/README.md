@@ -11,6 +11,7 @@ From the repository root, with Python 3.12:
 ```sh
 python -m pip install -r verification/requirements.txt
 python verification/verify.py
+python verification/verify-menu.py
 ```
 
 The two dependencies are pinned to the versions used to verify the script.
@@ -62,11 +63,45 @@ PASS: finite verification suite.
 Last digits may vary with Python, BLAS and operating system. The script uses
 explicit numerical tolerances, not exact equality of displayed digits.
 
+## Duration-menu checks
+
+The second script preserves the preceding fixed-contact checks and adds evidence for the [duration-menu frontier](../science/duration-menu.md), [matched gap](../science/coherent-feedback-gap.md), and [time-only boundary](../science/contact-time.md).
+
+| Check | What it tests |
+| --- | --- |
+| Outward decimal certificate | Enclose the two explicit single-slot amortized classical bounds and the pooled Bell-probe information under the same true unknown rate. Verify positive denominators, the stated intervals, and a strict ratio above 2.08. |
+| Spectral labelled SLD | Independently construct each density matrix and its rate derivative (rescaling the accumulated-strength derivative by duration), solve for the spectral SLDs, pool the matrices, and check mean and variance of the two-call efficient observable. |
+| Affine amortized information (400 cases) | Generate interior Bloch vectors, construct the two SLD metrics and affine matrix independently, and maximize the quadratic in the incoming tangent by linear algebra. Check the completed-square inverse identity and the uniform increment bound. |
+| Menu-design kink | Numerically construct the two active maximizing states at the intersection of their directional curves. Balance their slopes with one probability and compare the pooled spectral Schur complement to that maximum. |
+| Limiting regimes | Check the high-temperature coefficient and the approach to the ideal short-slot temperature information rate; these are finite diagnostics of the analytic limits. |
+
+For the outward certificate all inputs are exact decimal constants. Python's Decimal arithmetic uses 60 significant digits with directed floor/ceiling rounding on every basic operation. Its correctly rounded nearest exponential and square root results are expanded by one adjacent decimal representable number at each end. Division is performed only after an interval excludes zero. The exact enclosure test checks:
+
+```text
+4.76048 < U1 < 4.76050
+5.86562 < U2 < 5.86565
+12.22699 < Bell efficient information < 12.22702
+Bell / max(U1,U2) > 2.08
+```
+
+Here U1 and U2 are the analytical universal increment bounds, not optimized single-probe measurements. The interval output prints both endpoints, including the strictly positive denominator enclosures and a ratio. Its certificate does not use a numerical search over controllers or a floating-point tolerance on these inequalities.
+
+Representative floating-point diagnostic output after those interval checks:
+
+```text
+Spectral labelled Bell SLD check: information=12.227004369 per call.
+400 affine Bloch amortized-completion and increment checks passed.
+Menu-design kink diagnostic: z=34.46273061, probability=0.37041214, optimum=12.754704499.
+High-temperature coefficient diagnostic: Bell=0.121764546, classical=0.045166556, ratio=2.6959006.
+Small-slot time-only rate diagnostic: 9.956449764 versus limit 9.956806510.
+PASS: duration-menu verification.
+```
+
+The optimizer diagnostic is not used to certify the strict gap. The analytical proof gives the optimum over adaptive controllers, while the finite interval test certifies a feasible Bell experiment against a proven explicit classical upper bound.
+
 ## Limits of these checks
 
-Finite tests and one-dimensional numerical optimizations do not establish the
-arbitrary-adaptive-strategy theorem or certify exact real-number interval
-bounds. The all-strategy conclusion follows from the analytic purification
+The floating-point tests and one-dimensional numerical optimizations do not establish the arbitrary-adaptive-strategy theorems or certify exact real-number interval bounds. The specifically identified outward-rounded certificate provides a numerical enclosure only for the finite duration-menu comparison. The all-strategy conclusion follows from the analytic purification
 derivative bound and the minimax argument, not from testing circuit samples.
 The classical-feedback bound quoted for the zero-dephasing prior model is
 inherited, not reproved by this script. The exact-calibration limit represents

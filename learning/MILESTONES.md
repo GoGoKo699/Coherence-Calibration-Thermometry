@@ -344,37 +344,36 @@ The single educational anchor is the Suzuki–Yang–Hayashi review. The [anchor
 
 ### M28 The calibration-budget scaling law
 
-**Central question.** How much separate information is needed to keep a fixed per-contact coherence gain?
+**Central question.** How much separate information is needed to keep a fixed per-contact coherence gain, and when can duration diversity supply it instead?
 
-**Understanding target.** Interpret j=J/N and derive the upper bound on recovered information proportional to j when calibration is small. Explain why sublinear J cannot sustain a nonzero asymptotic per-call increment at a fixed regular point.
+**Understanding target.** Interpret j=J/N and derive the upper bound on recovered information proportional to j when calibration is small. Explain why sublinear J cannot sustain a nonzero asymptotic per-call increment at a fixed-duration regular point. For a common physical rate across a duration menu, derive the minimized upper envelope of directional information. Use the active slopes at its minimum to explain why at most two settings suffice and why pooling matrices precedes nuisance projection.
 
 **Prerequisites and story role.** [M20](#m20-independent-calibration-makes-the-tangent-costly), [M22](#m22-the-exact-scalar-frontier-as-a-converse), [M27](#m27-endpoints-singularities-and-equality).
 
-**Conceptual connection.** The number of calibration bits or shots is not specified by the theorem; their FI must be measured or modeled in the experiment's units.
+**Conceptual connection.** The number of external calibration bits or shots is not specified by the fixed-contact theorem; their FI must be measured or modeled in the experiment's units. A duration menu changes the sensing design itself and can avoid the separate calibration record.
 
-**Canonical sources.** [Exact frontier and attaining receiver](../science/calibration-frontier.md); [Physical interpretation and scope](../science/interpretation.md).
+**Canonical sources.** [Exact frontier and attaining receiver](../science/calibration-frontier.md); [Duration-menu theorem](../science/duration-menu.md); [Physical interpretation and scope](../science/interpretation.md).
 
 ### M29 Same physical channel, different knowledge
 
-**Central question.** What does the numerical operating point reveal about reported coherent advantages?
+**Central question.** How can one distinguish a calibration-information gain from a genuine coherent-feedback gain?
 
-**Understanding target.** Reproduce the population benchmark and the calibrated optimum, then compare finite J/N values. Hold the true positive dephasing strength and fixed contact law the same while varying independently supplied calibration.
+**Understanding target.** Reproduce the population benchmark and the calibrated optimum, then compare finite J/N values. Hold the true positive dephasing strength and fixed contact law the same while varying independently supplied calibration. Then use the affine Bloch metric and Schur complement to bound the *increment* of classical-feedback information for any retained-sensor state and tangent. Compare the certified two-duration bound with the labelled Bell experiment, and explain the ordered high-temperature limit.
 
 **Prerequisites and story role.** [M13](#m13-a-robust-population-benchmark), [M19](#m19-the-no-calibration-theorem), [M22](#m22-the-exact-scalar-frontier-as-a-converse), [M27](#m27-endpoints-singularities-and-equality), [M28](#m28-the-calibration-budget-scaling-law).
 
-**Conceptual connection.** Do not call the known-versus-unknown information ratio a quantum-over-classical advantage ratio. The universal bound identifies a distinction between calibration knowledge and noise magnitude.
+**Conceptual connection.** Do not call the known-versus-unknown information ratio a quantum-over-classical advantage ratio. The universal fixed-duration bound identifies a distinction between calibration knowledge and noise magnitude. The menu example compares all strategies at the same resource and proves a genuine ancillary advantage.
 
-**Canonical sources.** [Physical interpretation and scope](../science/interpretation.md); [Exact frontier and attaining receiver](../science/calibration-frontier.md).
+**Canonical sources.** [Physical interpretation and scope](../science/interpretation.md); [Exact frontier and attaining receiver](../science/calibration-frontier.md); [Coherent-feedback comparison](../science/coherent-feedback-gap.md).
 
 ### M30 Scientific synthesis and boundaries
 
-**Central question.** When must calibration be counted before claiming coherent gain?
+**Central question.** When does duration choice restore coherent gain, and why can the result disappear under time-only accounting?
 
-**Understanding target.** Explain the whole theorem: admissible contacts, nuisance-robust target, least-favorable tangent, additive dilation norm, exact FI resource curve, simple attaining receiver, and numerical interpretation.
+**Understanding target.** Explain all three resource contracts: fixed-slot calibration, the finite duration-menu theorem, and the separate exposure-only bound. Derive why the small-slot normalized-coherence information becomes negligible per unit time and prove the semigroup subdivision converse, then explain the energy-click attaining limit.
 
 **Prerequisites and story role.** [M12](#m12-the-complete-operational-estimation-problem), [M18](#m18-a-bound-for-the-entire-adaptive-circuit), [M19](#m19-the-no-calibration-theorem), [M22](#m22-the-exact-scalar-frontier-as-a-converse), [M26](#m26-the-efficient-scalar-measurement-with-calibration), [M27](#m27-endpoints-singularities-and-equality), [M28](#m28-the-calibration-budget-scaling-law), [M29](#m29-same-physical-channel-different-knowledge).
 
-**Conceptual connection.** Distinguish this exact regular local fixed-duration theorem from global minimax claims, variable-duration strategies, unknown relaxation coupling, inaccessible bath observations and a physical cost model for external calibration.
+**Conceptual connection.** Distinguish the regular local fixed-slot and menu theorems from each other, and from wall-clock performance, global minimax claims, unknown relaxation coupling, or inaccessible bath observations. A gain under a constrained menu need not survive a different accounting regime.
 
-**Canonical sources.** [Scientific reading route](../science/README.md); [Model and assumptions](../science/model.md); [Universal adaptive converse](../science/adaptive-converse.md); [Exact frontier and attaining receiver](../science/calibration-frontier.md); [Physical interpretation and scope](../science/interpretation.md).
-
+**Canonical sources.** [Scientific reading route](../science/README.md); [Model and assumptions](../science/model.md); [Universal adaptive converse](../science/adaptive-converse.md); [Exact frontier and attaining receiver](../science/calibration-frontier.md); [Physical interpretation and scope](../science/interpretation.md); [Duration-menu theorem](../science/duration-menu.md); [Coherent-feedback comparison](../science/coherent-feedback-gap.md); [Contact-time boundary](../science/contact-time.md).
