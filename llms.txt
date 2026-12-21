@@ -1,21 +1,24 @@
 # Coherence Calibration Thermometry
 
-Question: can coherent-feedback thermometry retain a precision advantage if extra pure dephasing is independently unknown? At fixed-duration fresh qubit thermal contacts, local nuisance-adjusted information has an exact calibration-resource frontier, with no gain over energy-basis preparation and readout in the absence of calibration.
+Question: can coherent-feedback thermometry retain a precision advantage if extra pure dephasing is independently unknown? At fixed-duration fresh qubit thermal contacts, local nuisance-adjusted information has an exact calibration-resource frontier, with no gain over energy-basis preparation and readout in the absence of calibration. A finite prescribed duration menu with one common unknown physical rate restores coherent-feedback gain without extra calibration; the all-strategy optimum is attained with at most two settings.
 
 ## Reading routes
 - Start with README.md and science/README.md for the operational story.
 - science/model.md: channel, local-unbiased scalar estimation, supplied resources, and theorem.
 - science/adaptive-converse.md: least-favorable nuisance tangent, Kraus derivative geometry and purification bound for all adaptive combs.
 - science/calibration-frontier.md: minimax equality, energy-correlated ancilla output SLD metric, and local efficient-score attainment.
+- science/duration-menu.md: exact menu minimax frontier, two-setting active-slope distribution and projected-score attainment.
+- science/coherent-feedback-gap.md: no-reference amortized SLD bound, outward-certified finite factor >2.08, and ordered high-temperature separation.
+- science/contact-time.md: cost-free fine-contact limit and optimal energy-probe rate.
 - science/interpretation.md: numerical matched example, calibration budget, known/unknown dephasing distinction, and limitations.
-- references/RELATED_WORK.md and references/references.bib: prior thermal-channel and quantum estimation results; the newly established contribution is the calibration frontier, not general SLD or channel-extension machinery.
+- references/RELATED_WORK.md and references/references.bib: prior thermal-channel and quantum estimation results; the contribution is the calibration/resource frontier and the matched menu gap, not general SLD or channel-extension machinery.
 - learning/ANCHOR.md: verified Suzuki–Yang–Hayashi educational anchor and corrected scalar nuisance framework.
 - learning/MILESTONES.md: exactly 30 project-specific understanding milestones.
 - learning/TUTORIAL.md: worked explanatory route.
-- verification/README.md and verification/verify.py: reproducible finite checks and their boundaries.
+- verification/README.md, verification/verify.py and verification/verify-menu.py: reproducible finite checks and their boundaries.
 
 ## Key distinctions
-- Fixed-duration independent channel calls, not an unknown bath trajectory, adjustable interrogation duration, or global Gibbs-state replacement.
+- Fixed-duration and prescribed finite-duration-menu independent channel calls are distinct contracts. The menu uses a shared unknown physical rate, not unrelated dephasing values for each setting. The separately stated time-only limit permits arbitrarily fine contacts and zero-cost reset. None assumes an unknown bath trajectory or global Gibbs-state replacement.
 - A local scalar temperature estimator is first-order unbiased in temperature and insensitive to the unknown dephasing. Known and independently unknown dephasing at the same physical channel are different experiments.
 - Count every call; independent calibration Fisher information J is a separate statistical resource, not furnished bath access or a free pilot.
 - The exact attainable quantity is nuisance-adjusted information, not a multiparameter simultaneous-estimation assertion, single-probe numerical QFI upper bound, or global finite-sample minimax guarantee.

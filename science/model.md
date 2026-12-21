@@ -1,5 +1,7 @@
 # Fixed-contact channel and calibration contract
 
+This page treats one fixed duration and the accumulated extra dephasing strength. The [duration-menu theorem](duration-menu.md) extends the contract to a shared unknown physical dephasing rate across several supplied durations; the fixed-slot formula here remains its one-duration benchmark.
+
 ## 1. Thermalization with a separately unknown coherence decay
 
 Use the energy basis $`\{|0\rangle,|1\rangle\}`$ of a probe qubit, with ground state first and known positive gap $`E=\hbar\Delta`$. A thermal contact of fixed duration maps the input density matrix $`\rho`$ to $`\sigma=\mathcal E_{\theta,d}(\rho)`$ as

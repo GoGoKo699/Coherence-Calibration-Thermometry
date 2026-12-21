@@ -39,7 +39,7 @@ r_\theta r_d&r_d^2
 C_w=\frac{4w(1-w)AB}{[wA+(1-w)B](1-r^2)}.
 ```
 
-If dephasing is supplied exactly, this contributes $`C_wr_\theta^2`$ temperature information per call. But when it is unknown, a variation in temperature accompanied by a variation in dephasing can keep $`r`$ unchanged. In particular for the given model $`r_d\ne0`$, take $`\theta'=1`$ and $`d'=-r_\theta/r_d`$. The rank-one contribution disappears from that tangent. A temperature estimator robust to the nuisance must work on this tangent too.
+If dephasing is supplied exactly, this contributes $`C_w r_\theta^2`$ temperature information per call. But when it is unknown, a variation in temperature accompanied by a variation in dephasing can keep $`r`$ unchanged. In particular for the given model $`r_d\ne0`$, take $`\theta'=1`$ and $`d'=-r_\theta/r_d`$. The rank-one contribution disappears from that tangent. A temperature estimator robust to the nuisance must work on this tangent too.
 
 ## 3. Pay for a separate calibration record
 
@@ -65,4 +65,18 @@ At the operating point with dimensionless inverse temperature about 0.0503124, f
 
 All rows use the same physical channel. The large difference arises from the amount of independent calibration information, rather than changing true noise. To recover half of the difference between the first and last rows, the frontier needs approximately 0.0110818 dimensionless calibration FI per contact. The numbers are rounded numerical evaluations of the analytic frontier, not measurements from an experiment. Use the [verification route](../verification/README.md) to reproduce them.
 
-These results address one specific regular local estimation problem. They do not say that an uncalibrated variable-duration thermometer can never benefit from quantum coherence, that inaccessible bath measurements are irrelevant, or that physical calibration cost equals a number of shots without an experimental model. See [physical interpretation and scope](../science/interpretation.md).
+## 5. Let the thermometer vary the duration
+
+Now allow two specified durations with one shared unknown physical dephasing rate. The duration changes the accumulated dephasing but does not introduce another independent nuisance. One duration has a normalized-coherence tangent that cancels its coherence score; the other duration can have a different cancelling tangent.
+
+A random duration label has no temperature or rate derivative of its own. Thus average the two information matrices *before* eliminating the common nuisance. Independently eliminating it for each duration would discard the information available from comparing the two outcomes. The [duration-menu theorem](../science/duration-menu.md) shows that two active settings suffice to attain the exact arbitrary-adaptive optimum, with a single protected reference and a labelled scalar measurement.
+
+For nominal inverse temperature 0.1, relaxation coefficient 1, true unknown physical dephasing rate 0.001 and permitted durations 0.005 and 0.125, consider a fair random choice of duration and a Bell probe. The projected information exceeds 12.22 per call. A classical-feedback controller, even if it keeps the sensing qubit coherent between contacts and adapts the duration, has information below 5.866 per call. This is a factor greater than 2.08, with no independent calibration.
+
+To see why the classical proof must be more than a one-probe QFI calculation, suppose a probe comes into a contact already carrying information. Its output tangent includes the transformed input tangent and the change of the channel itself. The proof uses the Bloch metric to bound the **increment** of this information for every possible input and tangent, then adds those increments using the channel and classical-record chain rule. See the [complete comparison and finite certificate](../science/coherent-feedback-gap.md).
+
+## 6. Count the resource that the device actually limits
+
+The duration-menu example is a comparison at the same prescribed menu and number of calls. It is not a comparison against a device allowed to interrupt the thermal semigroup at arbitrarily many free resets. If only total exposure time is charged and there is no cost to making or measuring many short contacts, the [time-only theorem](../science/contact-time.md) shows that energy clicks already achieve the exact attainable rate. Its mathematical proof subdivides the semigroup *for the converse* without introducing any physical operations between the virtual pieces.
+
+These three statements fit together: single-duration ignorance loses coherent gain; a fixed menu can restore it; cost-free fine control changes the accounting and admits an energy-only optimum. None claims global minimax precision or a device's practical wall-clock advantage. See [physical interpretation and scope](../science/interpretation.md).
